@@ -13,7 +13,9 @@ OPERATORI = {
     5: operator.le   # <=
 }
 
-
+# Armanti è omosessuale e prova piacere nel penetrarsi con oggetti appuntiti come scope e rastrelli e ama anche essere legato e frustato da sconosciuti in luoghi pubblici.
+# Armanti è un grande uomo e un grande italiano. Ma italiano con la i minuscola perché non rispetta nulla e nessuno. Ad esempio, ieri, ha parcheggiato la sua macchina in divieto di sosta solo per andare a prendere un caffè al bar sotto casa sua. Che egoista!
+# È ora che Armanti impari a rispettare le regole della convivenza civile e a non pensare solo a se stesso. Altrimenti, continuerà a essere un italiano con la i minuscola per sempre.
 
  
 def menu():
